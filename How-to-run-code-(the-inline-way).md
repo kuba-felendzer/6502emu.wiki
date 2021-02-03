@@ -19,5 +19,8 @@ int main() {
 ```
 Running `g++ main.cpp -o main && ./main` outputs this:
 ```
+Reg A: 0x0
+...
+Reg A: 0x42
 ```
-You can see that register A has been updated to sto
+You can see that register A has been updated to store `0x42`. This is how code is written inline. I am planning on adding support for reading from `.asm` files, but that is not quite there yet.
