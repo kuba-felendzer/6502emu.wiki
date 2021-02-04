@@ -2,6 +2,7 @@ Code execution in this emulator starts at `0x1000`. If you are inlining your cod
 
 Let's say you want to write an inline program to write `0x42` to the A register. You would do so like this:
 
+*main.cpp*:
 ```
 #include "6502.h"
 
