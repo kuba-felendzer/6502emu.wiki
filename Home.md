@@ -3,7 +3,7 @@
 A simple 6052 emulator in C++
 
 ## Current Abilities
-- Can load a value into the A register with `INS_LDA_IM`
+- Can load a value into the A register with `LDA`
 
 
 ## Planned Abilites
