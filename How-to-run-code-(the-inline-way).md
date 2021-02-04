@@ -10,7 +10,7 @@ int main() {
 	CPU cpu; // create the cpu
         cpu.printreg(); // print the registers
 	cpu.reset(mem); // reset the memory and cpu
-	mem[0x1000] = CPU::INS_LDA_IM; // add the instruction "INS_LDA_IM" to memory at 0x1000
+	mem[0x1000] = CPU::LDA; // add the instruction "LDA" to memory at 0x1000
 	mem[0x1001] = 0x42; // add "0x42" right after the LDA instruction
 	cpu.exec(2, mem); // execute 2 clock cycles of data
 	cpu.printreg(); // print the registers
