@@ -1,6 +1,6 @@
 # 6502emu Wiki Page
 
-A simple 6052 emulator in C++
+A simple 6502 emulator in C++
 
 ## Current Abilities
 - Can load a value into the A, X, or Y registers with `LDA`, `LDX`, or `LDY`, respectively
