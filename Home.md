@@ -13,3 +13,5 @@ This works, but I've had some issues outputting with `printreg()`. I don't know 
 ## Planned Abilities
 - Use an entire instruction set
 - Read and execute `.asm` files
+
+Small Note: if your program has a bug in it, the whole thing will just stop at the buggy instruction. I'm not going to bother with trying to implement error messages right now, I might when I implement reading `.asm` files.
